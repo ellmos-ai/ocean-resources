@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Extracted from ellmos-ai/open-ocean@6d1afeaa7831a100bfb6ffd599bc6ec4e4696f3a/tools/windows_job.py
+# Extracted from open201miles/201miles-adaptive-installer@6d1afeaa7831a100bfb6ffd599bc6ec4e4696f3a/tools/windows_job.py
 """Kill-on-close Windows job object for the supervised runtime child.
 
 On Windows ``Popen.terminate()`` only ends the direct child, so helpers the runtime

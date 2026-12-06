@@ -12,7 +12,7 @@ Vielen Dank für Ihr Interesse, zu `ocean-resources` beizutragen!
 
 ### Pull Requests & Entwicklungs-Workflow
 
-1. Forken und klonen Sie das Repository lokal (`git clone https://github.com/ellmos-ai/ocean-resources.git`).
+1. Forken und klonen Sie das Repository lokal (`git clone https://github.com/open201miles/201miles-resources.git`).
 2. Erstellen Sie einen dedizierten Feature- oder Fix-Branch: `git checkout -b feature/mein-feature` bzw. `fix/mein-fix`.
 3. Halten Sie die Versionsnummer (`version` in `pyproject.toml`) unverändert; Versionserhöhungen erfolgen ausschließlich im Rahmen autorisierter Release-Zyklen.
 4. Führen Sie vor jedem Commit alle Linter und Tests in einer isolierten virtuellen Umgebung aus:
@@ -48,7 +48,7 @@ Thank you for your interest in contributing to `ocean-resources`!
 
 ### Pull Requests & Development Workflow
 
-1. Fork and clone the repository to a local working directory (`git clone https://github.com/ellmos-ai/ocean-resources.git`).
+1. Fork and clone the repository to a local working directory (`git clone https://github.com/open201miles/201miles-resources.git`).
 2. Create a dedicated feature or fix branch: `git checkout -b feature/my-feature` or `fix/my-fix`.
 3. Keep the project version (`version` in `pyproject.toml`) strictly untouched; version bumps are reserved for formal release cycles.
 4. Run all linters and test suites in an isolated virtual environment before committing:

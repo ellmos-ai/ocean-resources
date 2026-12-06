@@ -19,7 +19,7 @@
 
 ## Offene Architektur- & Plattform-Aufgaben / Open Roadmap Items
 
-- [ ] **GitHub Private Vulnerability Reporting aktivieren (Repository-Admin):** In den GitHub-Repository-Einstellungen von `ellmos-ai/ocean-resources` Private Vulnerability Reporting aktivieren (`Security -> Private vulnerability reporting`), sodass Sicherheitsmeldungen direkt über GitHub Advisories eingereicht werden können.
+- [ ] **GitHub Private Vulnerability Reporting aktivieren (Repository-Admin):** In den GitHub-Repository-Einstellungen von `open201miles/201miles-resources` Private Vulnerability Reporting aktivieren (`Security -> Private vulnerability reporting`), sodass Sicherheitsmeldungen direkt über GitHub Advisories eingereicht werden können.
 - [ ] **Nativer Windows-ACL-Prüfer für `ConfiguredHost`:** `ConfiguredHost` verweigert auf Windows derzeit bewusst das Laden privater Token-/Host-Konfigurationen (`fail-closed`), bis eine geprüfte native Windows-DACL-Verifikation (analog zu POSIX `0600`/`0700`) vorliegt.
 - [ ] **Nativer Windows-Inode-/Handle-Reader für `LOAD_PENDING`:** `model_dispatch.require_dispatch_permission` nutzt POSIX-`flock`/Inode-Fencing und bleibt unter Windows für gestuftes Modell-Laden geschlossen, bis ein gleichwertiger Windows-File-ID-/Lock-Nachweis spezifiziert und abgenommen ist.
 - [ ] **Kalibrierung der `RunCooldownPolicy`-Schwellenwerte im Dauerbetrieb:** Langzeitbeobachtung der 32-MiB/min-Swap-Schranke und der 60-s-Mindestpause auf Apple-Silicon-Workstations mit großem Unified Memory.
