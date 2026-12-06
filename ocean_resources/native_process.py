@@ -3,7 +3,7 @@
 # Preserve the upstream portable attribute probes exactly during extraction.
 """Native process fences extracted without algorithm changes from open-ocean.
 
-Source: ellmos-ai/open-ocean@6d1afeaa7831a100bfb6ffd599bc6ec4e4696f3a,
+Source: open201miles/201miles-adaptive-installer@6d1afeaa7831a100bfb6ffd599bc6ec4e4696f3a,
 tools/runtime_supervisor.py. Only the owned-child fence dependency closure is
 packaged here; no lifecycle HTTP server or runtime discovery is imported.
 """

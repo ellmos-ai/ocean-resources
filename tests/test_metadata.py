@@ -245,7 +245,7 @@ def test_llm_installation_guidance_present():
     llms_txt = (REPO_ROOT / "llms.txt").read_text(encoding="utf-8")
 
     assert "### Install with your LLM" in en_readme
-    assert "Install and verify https://github.com/ellmos-ai/ocean-resources" in en_readme
+    assert "Install and verify https://github.com/open201miles/201miles-resources" in en_readme
     assert "### Mit deinem LLM installieren" in de_readme
 
     for doc_name, content in (("README.md", en_readme), ("README_de.md", de_readme)):

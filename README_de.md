@@ -1,7 +1,7 @@
 # ocean-resources — RAM-Distributor & Modell-Runtime-Scheduler
 
 [![Version: 0.2.0](https://img.shields.io/badge/version-0.2.0-blue.svg)](pyproject.toml)
-[![CI](https://github.com/ellmos-ai/ocean-resources/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
+[![CI](https://github.com/open201miles/201miles-resources/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python: 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
 [![Tests: Passing](https://img.shields.io/badge/tests-passing%20%7C%20100%25%20green-success.svg)](tests/)
@@ -247,7 +247,7 @@ sequenceDiagram
 
 ```bash
 # 1. Repository klonen
-git clone https://github.com/ellmos-ai/ocean-resources.git
+git clone https://github.com/open201miles/201miles-resources.git
 cd ocean-resources
 
 # 2. Paket im Entwicklungsmodus in isolierter Umgebung (.venv) installieren
@@ -264,7 +264,7 @@ python -m ocean_resources manifest
 ### Mit deinem LLM installieren / Install with your LLM
 
 ```text
-Installiere und verifiziere https://github.com/ellmos-ai/ocean-resources (Release-Tag/Commit-Pin bevorzugen, keine ungeprüften curl|sh-Pipes):
+Installiere und verifiziere https://github.com/open201miles/201miles-resources (Release-Tag/Commit-Pin bevorzugen, keine ungeprüften curl|sh-Pipes):
 1. Lies zuerst llms.txt und SKILL.md im Repo-Root.
 2. Erstelle eine isolierte Umgebung (.venv) und führe den Installationsbefehl aus llms.txt aus.
 3. Prüfe die Installation mit dem Verifikationsbefehl (python -m pytest && python -m ocean_resources manifest) und berichte das Ergebnis.

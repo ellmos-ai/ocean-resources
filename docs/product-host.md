@@ -193,7 +193,7 @@ workloads must first be migrated into this registered cooperative protocol.
 The configured validator is reviewed privileged local code, never an upload from
 a requesting process. Its pinned source is rechecked before each validation.
 The extracted process fence dependency closure retains the implementations from
-`ellmos-ai/open-ocean@6d1afeaa7831a100bfb6ffd599bc6ec4e4696f3a`; it no longer depends
+`open201miles/201miles-adaptive-installer@6d1afeaa7831a100bfb6ffd599bc6ec4e4696f3a`; it no longer depends
 on the unrelated and missing top-level `tools` Python package.
 
 ## API, client TTL and fairness
